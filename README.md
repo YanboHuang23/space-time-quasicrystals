@@ -151,9 +151,7 @@ See [`src/README.md`](src/README.md) for a module-by-module guide.
     └── 3mt/          # 3-minute-talk slides and script
 ```
 
-## References & reading list
-
-Papers I read week by week during the project. The PDFs are not redistributed here.
+## References
 
 **Background: space-time and time-varying media**
 - Y. Sharabi, A. Dikopoltsev, E. Lustig, Y. Lumer and M. Segev. *Spatiotemporal photonic crystals.* **Optica** 9(6):585, 2022.
@@ -180,7 +178,7 @@ I thank **Dr T. V. Raziman** for supervising this project and the **Imperial Col
 
 ## Author
 
-**Yanbo Huang**: BSc Mathematics, Imperial College London · M.S. Computer Science, NYU Courant · [GitHub](https://github.com/YanboHuang23)
+**Yanbo Huang**: BSc Mathematics, Imperial College London · [GitHub](https://github.com/YanboHuang23)
 
 ## License
 
