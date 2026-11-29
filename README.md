@@ -9,6 +9,8 @@
 [![3MT](https://img.shields.io/badge/3MT-PDF-b31b1b?style=flat-square)](presentations/3mt/space-time-quasicrystals-3mt.pdf)
 [![Notes](https://img.shields.io/badge/notes-PDF-b31b1b?style=flat-square)](notes/space-time-quasicrystal-notes.pdf)
 [![Notebook](https://img.shields.io/badge/code-Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white)](src/space_time_crystal.ipynb)
+[![Code: MIT](https://img.shields.io/badge/code-MIT-yellow?style=flat-square)](LICENSE)
+[![Content: CC BY 4.0](https://img.shields.io/badge/content-CC%20BY%204.0-lightgrey?style=flat-square)](LICENSE-CC-BY-4.0.md)
 
 <img src="figures/frames/galilean_schematic.png" width="85%" alt="A space-time crystal modulated along z - vt (left) becomes a static stratified medium in the Galilean co-moving frame z' = z - vt (right)" />
 
@@ -133,6 +135,8 @@ See [`src/README.md`](src/README.md) for a module-by-module guide.
 ```
 .
 ├── README.md
+├── LICENSE                    # MIT (code)
+├── LICENSE-CC-BY-4.0.md       # CC BY 4.0 (notes, slides, figures)
 ├── requirements.txt
 ├── src/
 │   ├── space_time_crystal.ipynb   # main notebook: all figures
@@ -177,3 +181,9 @@ I thank **Dr T. V. Raziman** for supervising this project and the **Imperial Col
 ## Author
 
 **Yanbo Huang**: BSc Mathematics, Imperial College London · M.S. Computer Science, NYU Courant · [GitHub](https://github.com/YanboHuang23)
+
+## License
+
+- **Code** (`src/`): [MIT License](LICENSE)
+- **Notes, slides and figures** (`notes/`, `presentations/`, `figures/`): [CC BY 4.0](LICENSE-CC-BY-4.0.md)
+- Third-party material in the slides (the Davies & Morini figure on slide 17 of the final talk, and the Tesseract imagery in the 3MT) remains the property of its owners. See [`LICENSE-CC-BY-4.0.md`](LICENSE-CC-BY-4.0.md).
